@@ -1,6 +1,7 @@
 # NaN Dictation
 
 [![Windows build](https://github.com/Huntsman1756/nan-dictation/actions/workflows/windows.yml/badge.svg)](https://github.com/Huntsman1756/nan-dictation/actions/workflows/windows.yml)
+[![Built with NaN](https://nan.builders/badge/built-with-nan-compact.svg)](https://nan.builders/?ref=built-with-nan)
 
 Press **F8**, speak, then press **F8** again. NaN Dictation sends your recording to [NaN Whisper](https://nan.builders/docs/models) and copies the transcript to the Windows clipboard. Review the text before pasting it into a terminal or AI assistant. The app never presses Enter or runs commands.
 
